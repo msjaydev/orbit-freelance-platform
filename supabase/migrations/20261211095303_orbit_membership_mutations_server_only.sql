@@ -1,0 +1,1 @@
+revoke insert, update, delete on table public.orbit_workspace_members from anon, authenticated, public;

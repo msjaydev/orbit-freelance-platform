@@ -1,0 +1,1 @@
+revoke all on table public.orbit_workspace_invitations from anon, authenticated, public;
